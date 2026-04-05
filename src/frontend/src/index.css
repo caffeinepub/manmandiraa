@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* ManMandiraa Design Tokens – OKLCH */
+    /* Ivory background: #FBF6EE → oklch(0.971 0.018 84) */
+    --background: 0.971 0.018 84;
+    /* Primary text: #1F1F1F → oklch(0.18 0 0) */
+    --foreground: 0.18 0 0;
+    /* Card/panel: #F3E7D7 → oklch(0.93 0.03 75) */
+    --card: 0.93 0.03 75;
+    --card-foreground: 0.18 0 0;
+    /* Popover */
+    --popover: 0.971 0.018 84;
+    --popover-foreground: 0.18 0 0;
+    /* Saffron primary: #D07A2D → oklch(0.63 0.155 54) */
+    --primary: 0.63 0.155 54;
+    --primary-foreground: 0.98 0 0;
+    /* Forest green secondary: #2E7D32 → oklch(0.52 0.15 148) */
+    --secondary: 0.52 0.15 148;
+    --secondary-foreground: 0.98 0 0;
+    /* Muted: #F3E7D7 */
+    --muted: 0.93 0.03 75;
+    /* Bark muted text: #6E6257 → oklch(0.46 0.03 60) */
+    --muted-foreground: 0.46 0.03 60;
+    /* Accent: golden #E7B15D → oklch(0.78 0.12 75) */
+    --accent: 0.78 0.12 75;
+    --accent-foreground: 0.18 0 0;
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Border: tan #E6D2BD → oklch(0.88 0.04 72) */
+    --border: 0.88 0.04 72;
+    --input: 0.88 0.04 72;
+    --ring: 0.63 0.155 54;
+    /* Charts */
+    --chart-1: 0.63 0.155 54;
+    --chart-2: 0.52 0.15 148;
+    --chart-3: 0.78 0.12 75;
+    --chart-4: 0.46 0.03 60;
+    --chart-5: 0.93 0.03 75;
+    /* Sidebar */
+    --sidebar: 0.971 0.018 84;
+    --sidebar-foreground: 0.18 0 0;
+    --sidebar-primary: 0.63 0.155 54;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.93 0.03 75;
+    --sidebar-accent-foreground: 0.18 0 0;
+    --sidebar-border: 0.88 0.04 72;
+    --sidebar-ring: 0.63 0.155 54;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", "General Sans", system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .font-playfair {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  .animate-fade-in-up {
+    animation: fadeInUp 0.7s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.7s ease-out forwards;
+  }
+
+  .opacity-0-init {
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
